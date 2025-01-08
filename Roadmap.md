@@ -6,6 +6,7 @@ Anyways, this is a silly repo that literally came about because I wanted to repl
 #Since I now have a "MVP" let's outline some roadmap goals:
 * Refactor to ensure this is more modular, I want this to be something I enjoy working on.
 * Refactor so that "Items" use points, rather than drawRect etc. This will allow us to use "custom" shapes.
+* Add: the index.html should function as an a basic docs with examples of the various transitions etc
 * Feature: Images can be used. This might be useful for an indie game website, who's logo could "wash" across the screen.
 * Feature: feature publish as an NPM package, allowing the first build to be easy for others to use.
 
